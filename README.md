@@ -23,8 +23,3 @@ git clone https://github.com/hatrang196/motel-management-system.git
 
 Open `index.html` in your browser.
 
-## Team
-
-- Nguyễn Thị Huyền Trân
-- Trần Hà Trang
-- Trần Xuân Trường
